@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DreamSafeMode</string>
+    <string name="start_warning">Do not use mobile \n radio while driving</string>
+    <string name="confirm">Confirm</string>
+    <string name="operation_disabled_mode">Operation disabled mode</string>
+    <string name="warining_gps">Reminder: in order to provide better service, \n please turn on GPS</string>
+    <string name="cancel">Cancel</string>
+    <string name="fatigue_driving">Driver fatigue</string>
+    <string name="over_speed">Overspeed</string>
+    <string name="operetion_disabled">Operation disabled</string>
+    <string name="remaining_time">Tips / Remaining time</string>
+</resources>

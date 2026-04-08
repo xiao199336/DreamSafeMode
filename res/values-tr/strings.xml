@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DreamSafeMode</string>
+    <string name="start_warning">Araç kullanırken araç telsizini kullanmayınız</string>
+    <string name="confirm">Onayla</string>
+    <string name="operation_disabled_mode">Çalışma modu devredışı</string>
+    <string name="warining_gps">Hatırlatma: Daha iyi hizmet verebilmek için lütfen GPS\'i açın.</string>
+    <string name="cancel">İptal</string>
+    <string name="fatigue_driving">Sürücü yorgunluğu</string>
+    <string name="over_speed">Aşırı hız</string>
+    <string name="operetion_disabled">İşlem devredışı</string>
+    <string name="remaining_time">Uyarı / Kalan zaman</string>
+</resources>

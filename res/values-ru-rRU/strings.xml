@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Безопасный режим</string>
+    <string name="start_warning">Не используйте радио во время движения</string>
+    <string name="confirm">Ok</string>
+    <string name="operation_disabled_mode">Режим отключения операций</string>
+    <string name="warining_gps">Напоминание: для улучшения обслуживания откройте GPS !</string>
+    <string name="cancel">Отменить</string>
+    <string name="fatigue_driving">Усталость водителя</string>
+    <string name="over_speed">Превышение скорости</string>
+    <string name="operetion_disabled">Операции отключены.</string>
+    <string name="remaining_time">Напоминание/Времени осталось</string>
+</resources>

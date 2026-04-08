@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="202.8dp"
+        android:layout_height="43dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:background="@drawable/shape_exhibition"
+
+        android:orientation="horizontal">
+        <ImageView
+            android:id="@+id/icon_exhibition"
+            android:layout_width="42.8dp"
+            android:layout_height="43dp"
+            android:background="#F35034"
+            android:src="@drawable/fatigue" />
+
+        <TextView
+            android:id="@+id/btn_not_full_touch_disable"
+            android:layout_width="160dp"
+            android:layout_height="43dp"
+            android:background="@drawable/fatigue_bg"
+            android:gravity="center"
+            android:text="@string/fatigue_driving"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+    </LinearLayout>
+    
+
+
+
+</RelativeLayout>
+<!--
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+   &lt;!&ndash; <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="43dp"
+        android:layout_gravity="bottom"
+
+        android:orientation="horizontal">&ndash;&gt;
+        &lt;!&ndash;<ImageView
+            android:layout_width="42.8dp"
+            android:layout_height="43dp"
+            android:background="#FF00B8EB"
+            android:src="@drawable/exhibition"/>&ndash;&gt;
+
+    <TextView
+        android:layout_width="220dp"
+        android:layout_height="43dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/exhibition_bg"
+        android:drawableLeft="@drawable/exhibition"
+        android:gravity="center"
+        android:textColor="#2C4768"
+        android:textSize="20sp"
+        android:text="进入行车禁止模式" />
+    &lt;!&ndash;</LinearLayout>&ndash;&gt;
+
+</RelativeLayout>-->

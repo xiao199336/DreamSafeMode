@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DreamSafeMode</string>
+    <string name="start_warning">请注意行车安全，\n行车过程中请勿操作车台</string>
+    <string name="confirm">确认</string>
+    <string name="operation_disabled_mode">进入行车禁止模式</string>
+    <string name="warining_gps">提醒:为了提供更好的服务，\n请您打开GPS</string>
+    <string name="cancel">取消</string>
+    <string name="fatigue_driving">疲劳驾驶</string>
+    <string name="over_speed">已超速</string>
+    <string name="operetion_disabled">行车禁止</string>
+    <string name="remaining_time">提示 /剩余时间</string>
+</resources>

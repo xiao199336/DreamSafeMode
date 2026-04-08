@@ -1,0 +1,14 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "DreamSafeMode",
+    srcs: ["java/**/*.java"],
+	resource_dirs: ["res"],
+    libs: ["framework"],
+    platform_apis: true,
+	static_libs: ["androidx.recyclerview_recyclerview"],
+    privileged: false,
+	certificate:"platform"
+}
